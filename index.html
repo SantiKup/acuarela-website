@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pinturas en Acuarela</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>Pinturas en Acuarela</h1>
+    <p>Exposición en línea de obras originales de acuarela</p>
+  </header>
+
+  <div class="band band--galeria">
+    <section id="galeria">
+      <h2>Galería</h2>
+      <div class="grid">
+        <img src="Images/Acuarela1.png" alt="Pintura 1">
+        <img src="Images/Acuarela2.png" alt="Pintura 2">
+        <img src="Images/Acuarela3.png" alt="Pintura 3">
+      </div>
+    </section>
+  </div>
+
+  <div class="band band--papel">
+    <!-- Sobre el pintor -->
+    <section id="sobre">
+      <h2>Sobre el pintor</h2>
+      <p>Breve biografía del pintor. Aquí se puede escribir unas pocas líneas 
+      sobre su estilo, trayectoria y pasión por la acuarela.</p>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Si quieres encargar una obra o preguntar por disponibilidad, 
+      contáctame en <a href="https://instagram.com/tuusuario" target="_blank">Instagram</a>.</p>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Pinturas en Acuarela</p>
+    </footer>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="hidden">
+    <span id="close">&times;</span>
+    <img id="lightbox-img" src="" alt="Pintura ampliada">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
